@@ -11,11 +11,11 @@
 # Any failed guard = exit != 0 WITHOUT touching the GPU.
 #
 # !!! ADJUST THESE ADDRESSES TO YOUR TOPOLOGY (lspci -tv) !!!
-GPU=0000:45:00.0        # GPU function
-AUD=0000:45:00.1        # GPU audio function (left unbound on purpose)
-BRIDGE=0000:06:00.0     # upstream TB bridge to remove for rescan
-ROOTPORT=00:01.1        # TB root port carrying the firmware window
-WINDOW_BASE=c1700000    # expected start of 32-bit prefetchable window
+GPU=0000:b8:00.0        # GPU function
+AUD=0000:b8:00.1        # GPU audio function (left unbound on purpose)
+BRIDGE=0000:79:00.0     # upstream TB bridge to remove for rescan
+ROOTPORT=0000:00:1d.0        # TB root port carrying the firmware window
+WINDOW_BASE=cf300000    # expected start of 32-bit prefetchable window
 
 LOG=/var/log/egpu-attach.log
 exec > >(tee -a "$LOG") 2>&1
