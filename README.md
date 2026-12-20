@@ -2,10 +2,9 @@
 
 **NVIDIA eGPU enablement on Apple T2 Intel Macs under Linux — Resizable BAR windowing method**
 
-Author: **Antonio Telesca** — IRST Institute ([irst-institute.eu](https://irst-institute.eu))
-ORCID: [0009-0003-3048-1044](https://orcid.org/0009-0003-3048-1044) · Web of Science ResearcherID: PKR-6753-2026 · Registered Expert, European Commission (ID: EX2026D1365471)
+Forked from [TelescaAntonio/t2-egpu-nvidia](https://github.com/TelescaAntonio/t2-egpu-nvidia).
 
-Companion repository for the paper: *"Circumventing Apple T2 Thunderbolt MMIO Restrictions: Enabling Large-BAR NVIDIA GPUs on Intel Macs via Resizable BAR Windowing"* (2026). DOI: [10.5281/zenodo.22011607](https://doi.org/10.5281/zenodo.22011607)
+Found the original repo when trying to turn an old mac I was not using into a homelab to run LLMs locally using GPUs sourced from Facebook Marketplace. Originally tried doing it on T2 Mint, but could not get it to work for whatever reason, so I tried to mimic the original repo's configuration and it worked. It is important to **FOLLOW THE INSTALLATION STEPS EXACTLY**.
 
 ---
 
