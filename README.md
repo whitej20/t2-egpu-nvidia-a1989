@@ -1,4 +1,4 @@
-# t2-egpu-nvidia
+# t2-egpu-nvidia-a1989
 
 **NVIDIA eGPU enablement on Apple T2 Intel Macs under Linux — Resizable BAR windowing method**
 
