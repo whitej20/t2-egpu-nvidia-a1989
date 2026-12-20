@@ -31,7 +31,7 @@ Validated: MacBookPro15,2 (A1989)
 
 ## ⚠️ Read before you try
 
-- On my configuration, **the displays stop working once Linux boots** when the eGPU is connected and powered on before startup, neither the Mac's internal display nor external monitors work after Linux fully boots (works on Limine, but not afterwards). The system continues running and is accessible through SSH. No idea why it does that ¯\_(ツ)_/¯
+- On my configuration, **the displays stop working once Linux boots** when the eGPU is connected and powered on before startup, neither the Mac's internal display nor external monitors work after Linux fully boots (works on Limine, but not afterwards). The system continues running and is accessible through SSH. No idea why it does that ¯\\_(ツ)_/¯
 - A wrong step (driver bound before BAR remediation, GSP enabled, BAR left above 4 GiB) **hard-hangs the machine instantly** with no log. The script fails closed at every guard — do not remove the guards.
 - PCI addresses (`45:00.0`, bridge `06:00.0`, root port `00:01.1`, window base `c1700000`) are **specific to this machine/topology**. Identify yours with `lspci -tv` and `lspci -vv -s 00:0x.y | grep Prefetchable` and update the script before running.
 - `nvidia-open` / GSP-only driver branches will **never** work on this platform (GSP boot kills the T2 fabric). Stay on a proprietary branch supporting `NVreg_EnableGpuFirmware=0` (validated: 580.173.02).
